@@ -1,5 +1,7 @@
 # Floating Wind Foundation CAPEX Optimizer v0.6
 
+**Live app:** [floatingwindcapexoptimizer.streamlit.app](https://floatingwindcapexoptimizer.streamlit.app/)
+
 Semi-sub template-based prototype implementing modules 1-6:
 
 1. Template platform scaling
